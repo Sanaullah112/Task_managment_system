@@ -1,0 +1,10 @@
+{
+    "recommendations": [
+        "ecmel.vscode-html-css",
+        "bradlc.vscode-tailwindcss",
+        "xabikos.javascriptsnippets",
+        "mgmcdermott.vscode-language-babel",
+        "dsznajder.es7-react-js-snippets",
+        "pkief.material-icon-theme"
+    ]
+}
